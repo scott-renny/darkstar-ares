@@ -1,10 +1,23 @@
-# Project Ares — Cerberus Virtual Cyber Range
+<div align="center">
+
+# Project Ares
+### Isolated Virtual Cyber Range · Detection Validation
+
+![scope: Cerberus virtual range](https://img.shields.io/badge/scope-Cerberus%20virtual%20range-2563eb?style=flat-square)
+![edition: range design](https://img.shields.io/badge/edition-range%20design-22d3ee?style=flat-square)
+
+[Architecture](docs/architecture.md) · [License](LICENSE)
+
+</div>
+
+[Mission](#mission) · [Scope](#scope) · [Hosting model](#hosting-model) · [On-demand guest catalog](#on-demand-guest-catalog) · [Engineering workflow](#engineering-workflow) · [Architecture](#architecture)
+
+---
 
 > **Status: REDESIGNED — October 5, 2026**
 >
 > Project Ares is no longer a dedicated physical system. Ares is an on-demand, isolated virtual cyber range hosted on Project Cerberus. The original Ares v1 Windows 10-era PC conversion and the planned Ares v2 hardware build are retired.
 
-![Virtual Range](https://img.shields.io/badge/platform-Cerberus%20Virtual%20Range-blue) ![Detection Validation](https://img.shields.io/badge/focus-detection%20validation-blue) ![Adversary Simulation](https://img.shields.io/badge/lab-controlled%20adversary%20simulation-red) ![License](https://img.shields.io/badge/license-MIT-green)
 
 ## Mission
 
