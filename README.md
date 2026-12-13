@@ -1,14 +1,33 @@
 # DARKSTAR-ARES
 
-Isolated cybersecurity engineering range within [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs).
+### Automated, isolated cybersecurity engineering range
 
-**Status: planned — deployment deferred until class completion and Network+ certification.** The December 3 design supersedes the October Cerberus-hosted range. Two independent headless Proxmox VE hosts are planned; purchase and functionality are not confirmed.
+Part of [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) within DARKSTAR SYSTEMS.
 
-- DARKSTAR-ATTK-01: attacker and exercise operator VMs.
-- DARKSTAR-DFND-01: defensive tooling and disposable target VMs.
-- DARKSTAR-MAIN-01: trusted management and development workstation, not the range host.
-- DARKSTAR-NET: network segmentation and controlled access design.
+**Status: planned — deployment deferred until class completion and Network+ certification.**
 
-Only authorized isolated exercises, synthetic data, minimum required telemetry and repeatable reset procedures. No cluster or permanent unnecessary guest fleet.
+ARES is designed around two enterprise-class Lenovo ThinkCentre M900 Tiny mini PCs running independent, headless Proxmox VE hypervisors. Instead of purchasing separate physical machines for each operating system, reusable virtual machines provide flexible attack, defense and target environments. Future DARKSTAR-AUTO-01 will provide centralized automation for repeatable, authorized exercises.
 
-[Architecture](docs/architecture.md) · [Hardware](docs/hardware.md) · [Network security](docs/network-security.md) · [Roadmap](docs/roadmap.md) · [VM inventory](docs/vm-inventory.md) · [Security](SECURITY.md) · [License](LICENSE)
+| System | Planned responsibility |
+|---|---|
+| DARKSTAR-ATTK-01 | Kali Linux and exercise-specific operator VMs |
+| DARKSTAR-DFND-01 | Rocky Linux, Windows Server, Windows clients and disposable target VMs |
+| DARKSTAR-AUTO-01 | Future centralized provisioning, validation, evidence collection and reset automation |
+| DARKSTAR-MAIN-01 | Trusted engineering and administration workstation |
+| DARKSTAR-NET | Segmentation and controlled access |
+
+Each mini PC targets an i7-6700T, 32 GB DDR4 and a new 1 TB SSD. Acquisition and functionality remain unconfirmed. No cluster, permanent unused guest fleet or separate physical machine per OS.
+
+## Exercise lifecycle
+
+Authorize and provision → validate isolation and telemetry → establish baseline → simulate → evaluate and remediate → retest → report → reset and verify.
+
+Automation will support repeatability, not replace operator judgment. Start with manual validation, then automate proven workflows through AUTO-01. Use free and open-source infrastructure tooling; Windows guests require appropriate licensing and approved learning scope.
+
+## Engineering records
+
+[Architecture](docs/architecture.md) · [Hardware](docs/hardware.md) · [VM inventory](docs/vm-inventory.md) · [Automation](docs/automation.md) · [Network security](docs/network-security.md) · [Roadmap](docs/roadmap.md) · [Dashboard concept](docs/dashboard.md)
+
+[Scenarios](scenarios/README.md) · [Playbooks](playbooks/README.md) · [Runbooks](runbooks/README.md) · [Reporting](reports/README.md) · [Security](SECURITY.md) · [License](LICENSE)
+
+The December 3 design supersedes the October Cerberus-hosted range. No deployment or live acceptance is claimed. Only authorized isolated exercises, synthetic data and sanitized public evidence.
