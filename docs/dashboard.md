@@ -1,5 +1,7 @@
 # Dashboard Concept
 
+This is a future concept, not an implemented dashboard. Reuse existing DARKSTAR management views and AUTO-01 automation interfaces where practical; no separate dashboard platform is required.
+
 ## Primary views
 
 - **Mission Control:** launch eligible scenarios, inspect prerequisites, start/reset, and invoke emergency stop.
