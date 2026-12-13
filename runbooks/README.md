@@ -9,7 +9,8 @@ Planned operator procedures:
 - emergency stop and containment;
 - failed reset/quarantine;
 - backup and recovery;
-- AWS lab provisioning and teardown;
+- AUTO-01 integration, scoped credentials and manual fallback;
+- separately approved cloud lab provisioning and teardown through DARKSTAR-CLOUDS;
 - evidence export, redaction, and retention;
 - hardware fault and capacity response.
 
