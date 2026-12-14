@@ -11,3 +11,9 @@ Deployment gate: class completed and Network+ earned. Hardware acquisition and t
 7. Add dashboard views only where measured need warrants them.
 
 The October 2026 Cerberus-hosted plan is superseded. No cluster, extra dedicated target hosts or mandatory lab sequence.
+
+## Detection engineering extension (2026-12-14)
+
+After existing deployment gates, prioritize Sigma rule evaluation and YARA file classification using benign synthetic fixtures and existing Wazuh/Suricata telemetry. Validate rule compatibility, false positives, evidence and reset; compare YARA-X only if useful. Evaluate MISP only when centralized IOC management is justified; OpenCTI is an alternative, Cortex conditional on an enrichment gap. No additional hosts or paid services required or approved.
+
+ARTEX remains a defensive literature and governance research topic only; no acquisition, installation or autonomous execution approved. Study detection coverage using benign synthetic telemetry. Follow DARKSTAR-GRC software approval and isolation requirements.
