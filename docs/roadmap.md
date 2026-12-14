@@ -17,3 +17,7 @@ The October 2026 Cerberus-hosted plan is superseded. No cluster, extra dedicated
 After existing deployment gates, prioritize Sigma rule evaluation and YARA file classification using benign synthetic fixtures and existing Wazuh/Suricata telemetry. Validate rule compatibility, false positives, evidence and reset; compare YARA-X only if useful. Evaluate MISP only when centralized IOC management is justified; OpenCTI is an alternative, Cortex conditional on an enrichment gap. No additional hosts or paid services required or approved.
 
 ARTEX remains a defensive literature and governance research topic only; no acquisition, installation or autonomous execution approved. Study detection coverage using benign synthetic telemetry. Follow DARKSTAR-GRC software approval and isolation requirements.
+
+## Additional assessment utilities (2026-12-14)
+
+Metasploit Framework is a planned candidate for authorized isolated lab validation after existing deployment gates; check Kali inventory and licensing before selection. Nikto is conditional on a demonstrated web assessment gap beyond existing candidates. Ghidra remains an isolated analysis candidate; reconcile USB-02 staged inventory before acquiring another copy. No additional hosts or paid editions required.
