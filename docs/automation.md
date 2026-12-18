@@ -1,6 +1,6 @@
 # Automation design
 
-**Automate repetition, not learning.** Future DARKSTAR-AUTO-01 is the planned central automation system for ARES. No separate ARES-CTRL physical system or custom controller platform is required. Manual workflows on MAIN-01 establish the baseline before automation; AUTO-01 deployment and tool selection remain pending.
+**Automate repetition, not learning.** Future DARKSTAR-AUTO-01 is the planned central automation system for ARES. No separate ARES-CTRL physical system or custom controller platform is required. Manual workflows on MAIN-01 establish the baseline before automation; AUTO-01 deployment remains pending; [Kestra Core OSS is recommended](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) for greenfield orchestration after commissioning and acceptance.
 
 ## Planned responsibilities
 
@@ -10,7 +10,7 @@
 - Collect scoped evidence, support remediation and retesting, and generate reports.
 - Restore or destroy disposable guests and verify reset before another run.
 
-Evaluate existing FOSS tools such as Ansible and supported Proxmox APIs when needed; no installation or selection is claimed. Use scoped service identities, management-only access and explicit approval for high-impact actions. Never bridge the lab to trusted networks. Emergency containment must remain available independently of AUTO-01.
+Use Ansible and supported Proxmox APIs where appropriate; Kestra orchestrates only authorized, validated workflows. No deployment or practical acceptance is claimed. Use scoped service identities, management-only access and explicit approval for high-impact actions. Never bridge the lab to trusted networks. Emergency containment must remain available independently of AUTO-01.
 
 ## Scenario contract
 
