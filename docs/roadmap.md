@@ -21,3 +21,7 @@ ARTEX remains a defensive literature and governance research topic only; no acqu
 ## Additional assessment utilities (2026-12-14)
 
 Metasploit Framework is a planned candidate for authorized isolated lab validation after existing deployment gates; check Kali inventory and licensing before selection. Nikto is conditional on a demonstrated web assessment gap beyond existing candidates. Ghidra remains an isolated analysis candidate; reconcile USB-02 staged inventory before acquiring another copy. No additional hosts or paid editions required.
+
+## AI-assisted SOC validation (2026-12-17)
+
+After the existing training, Network+ and isolation gates, reuse ARES-06/08/09 for a single detection-to-case capstone under the [DARKSTAR-LABS integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md). Wazuh and Suricata remain authoritative; Sigma/YARA evaluation remains as previously planned. Use scoped synthetic or authorized isolated telemetry, deterministic parsing, optional local AI summaries and human verification. No autonomous remediation, trusted-network bridge, additional sensor platform, host or paid service. Document detection correctness, approval, failure, retest and reset; no deployment acceptance claimed.
