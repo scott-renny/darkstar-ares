@@ -1,6 +1,6 @@
 # Scenario Catalogue
 
-All scenarios are controlled simulations using synthetic identities/data and authorized systems. Detailed procedures will be added only with their safety, telemetry, abort, cleanup, and reset controls.
+The table is a planned range implementation-candidate registry, not an additional lab catalogue. The authoritative exercise definitions, procedures, scoped validation and sanitized lab evidence are [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/lab-catalogue.md#identity-and-adversary-validation--ares). All scenarios are to be controlled simulations using synthetic identities/data and authorized systems. Operational simulation modules and contracts belong here only after their safety, telemetry, abort, cleanup and reset controls are reviewed.
 
 | Scenario | Goal | Initial implementation approach |
 |---|---|---|

@@ -22,4 +22,4 @@
 8. Corrective actions, owners, and target dates
 9. Reset/teardown verification
 
-Only sanitized examples belong in the public repository. Raw logs, credentials, host details, and sensitive detection logic remain outside version control.
+DARKSTAR-LABS owns sanitized exercise validation and lab evidence. This repository retains the operational reporting contract and links to relevant [lab exercises](https://github.com/scott-renny/darkstar-labs/blob/main/docs/lab-catalogue.md#identity-and-adversary-validation--ares). Only sanitized operational examples belong in the public repository. Raw logs, credentials, host details, and sensitive detection logic remain outside version control.
