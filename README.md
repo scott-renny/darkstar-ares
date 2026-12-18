@@ -6,7 +6,7 @@ Part of [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) within DAR
 
 **Status: planned — deployment deferred until class completion and Network+ certification.**
 
-ARES is designed around two enterprise-class Lenovo ThinkCentre M900 Tiny mini PCs running independent, headless Proxmox VE hypervisors. Instead of purchasing separate physical machines for each operating system, reusable virtual machines provide flexible attack, defense and target environments. Future DARKSTAR-AUTO-01 will provide centralized automation for repeatable, authorized exercises.
+ARES is designed around two enterprise-class Lenovo ThinkCentre M900 Tiny mini PCs running independent, headless Proxmox VE hypervisors. Instead of purchasing separate physical machines for each operating system, reusable virtual machines provide flexible attack, defense and target environments. Future DARKSTAR-AUTO-01 will provide centralized automation for repeatable, authorized exercises; [Kestra Core OSS is recommended](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md), pending commissioning and practical validation. Planned AI SOC reporting does not remove ARES isolation or training gates.
 
 | System | Planned responsibility |
 |---|---|
