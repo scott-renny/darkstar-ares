@@ -24,6 +24,23 @@ Authorize and provision → validate isolation and telemetry → establish basel
 
 Automation will support repeatability, not replace operator judgment. Start with manual validation, then automate proven workflows through AUTO-01. Use free and open-source infrastructure tooling; Windows guests require appropriate licensing and approved learning scope.
 
+
+## Planned exercise lifecycle
+
+```mermaid
+flowchart TD
+    A[Authorize and provision] --> B{Isolation and telemetry verified?}
+    B -->|No| C[Stop and resolve]
+    B -->|Yes| D[Establish baseline]
+    D --> E[Authorized simulation]
+    E --> F[Evaluate and remediate]
+    F --> G[Retest]
+    G --> H[Report]
+    H --> I[Reset and verify]
+```
+
+Design only; range deployment remains deferred. Source: [range roadmap](docs/roadmap.md).
+
 ## Engineering records
 
 [Architecture](docs/architecture.md) · [Hardware](docs/hardware.md) · [VM inventory](docs/vm-inventory.md) · [Automation](docs/automation.md) · [Network security](docs/network-security.md) · [Roadmap](docs/roadmap.md) · [Dashboard concept](docs/dashboard.md)
