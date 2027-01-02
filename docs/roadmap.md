@@ -2,7 +2,7 @@
 
 Deployment gate: class completed and Network+ earned. Hardware acquisition and testing remain unverified.
 
-1. Verify both candidate systems and required parts.
+1. Verify all three candidate systems and required parts; confirm the role separation, resource requirements and OS inventory before acquisition or deployment.
 2. Install independent Proxmox VE hosts; establish management and recovery.
 3. Implement and test DARKSTAR-NET isolation.
 4. Build minimum reusable guest templates and reset procedures.
@@ -10,7 +10,7 @@ Deployment gate: class completed and Network+ earned. Hardware acquisition and t
 6. Integrate proven repeatable workflows with future DARKSTAR-AUTO-01; validate scoped access, failure handling and reset.
 7. Add dashboard views only where measured need warrants them.
 
-The October 2026 Cerberus-hosted plan is superseded. No cluster, extra dedicated target hosts or mandatory lab sequence.
+The October 2026 Cerberus-hosted plan is superseded. No cluster or mandatory lab sequence; dedicated target placement remains a design decision for the three candidate systems.
 
 ## Detection engineering extension (2026-12-14)
 
