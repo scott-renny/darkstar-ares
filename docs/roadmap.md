@@ -2,7 +2,7 @@
 
 Deployment gate: class completed and Network+ earned. Hardware acquisition and testing remain unverified.
 
-1. Verify all three candidate systems and required parts; confirm the role separation, resource requirements and OS inventory before acquisition or deployment.
+1. Verify all three candidate systems and required parts; confirm the role separation, resource requirements and OS inventory before commissioning and workload deployment.
 2. Install independent Proxmox VE hosts; establish management and recovery.
 3. Implement and test DARKSTAR-NET isolation.
 4. Build minimum reusable guest templates and reset procedures.
