@@ -22,7 +22,7 @@ The i7-6700T mini PCs are candidates; 32 GB DDR4 and a new 1 TB SSD per host wer
 
 Authorize and provision → validate isolation and telemetry → establish baseline → simulate → evaluate and remediate → retest → report → reset and verify.
 
-Automation will support repeatability, not replace operator judgment. Start with manual validation, then automate proven workflows through AUTO-01. Use free and open-source infrastructure tooling; Windows guests require appropriate licensing and approved learning scope.
+Automation will support repeatability, not replace operator judgment. Start with manual validation, then automate proven workflows through the dedicated automation host. Use free and open-source infrastructure tooling; Windows guests require appropriate licensing and approved learning scope.
 
 
 ## Planned exercise lifecycle
@@ -47,4 +47,4 @@ Design only; range deployment remains deferred. Source: [range roadmap](docs/roa
 
 [Scenarios](scenarios/README.md) · [Playbooks](playbooks/README.md) · [Runbooks](runbooks/README.md) · [Reporting](reports/README.md) · [Security](SECURITY.md) · [License](LICENSE)
 
-Lab definitions, procedures, validation and sanitized lab evidence are maintained in [DARKSTAR-LABS: ARES catalogue](https://github.com/scott-renny/darkstar-labs/blob/main/docs/lab-catalogue.md#identity-and-adversary-validation--ares). This repository retains the range design, scenario implementation contracts, operator runbooks and configuration. The December 3 design supersedes the October Cerberus-hosted range. No deployment or live acceptance is claimed. Only authorized isolated exercises, synthetic data and sanitized public evidence.
+Lab definitions, procedures, validation and sanitized lab evidence are maintained in [DARKSTAR-LABS: ARES catalogue](https://github.com/scott-renny/darkstar-labs/blob/main/docs/lab-catalogue.md#identity-and-adversary-validation--ares). This repository retains the range design, scenario implementation contracts, operator runbooks and configuration. The December 3 design supersedes the earlier workstation-hosted range design. No deployment or live acceptance is claimed. Only authorized isolated exercises, synthetic data and sanitized public evidence.
